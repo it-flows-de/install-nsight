@@ -1,0 +1,7 @@
+*.config
+*.secrets
+*.lock
+logs/
+download/
+bootstrap.log
+*.zip
